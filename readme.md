@@ -1,4 +1,4 @@
-# 1.6 GDPS
+# 1.6 GDPS [![Build](https://github.com/Wayveyx/1.6-GDPS-Geode-Src/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/Wayveyx/1.6-GDPS-Geode-Src/actions/workflows/cmake-multi-platform.yml)
 -- PUBLIC BETA --
 
 ## EMAIL VERIFICATION IS REQUIRED!
